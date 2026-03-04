@@ -8,11 +8,11 @@ I love my job and what I do — whether it’s designing resilient systems, trou
 ---
 
 ## 🌟 My Approach  
-- 🔭 I like to see the **big picture**, listen carefully to requirements, and offer the best approach.  
+- 🔭 I approach projects with a big‑picture mindset, aligning technical solutions with strategic goals. 
 - ⚡ I tend to be **proactive rather than reactive** when facing challenges.  
 - 📚 I enjoy **studying and implementing new solutions**, always keeping scalability and security in mind.  
 - 🧑‍🏫 I value **teaching and transferring knowledge** to peers.  
-- 🧪 I maintain a **home lab** to test, break, fix, and learn — because experimentation is the best teacher.  
+- 🧪 My home lab is a sandbox for experimentation, where I validate solutions before bringing them into production.  
 
 ---
 
@@ -23,8 +23,8 @@ This helps me:
 - Understand how people interact with technology.  
 - Communicate solutions clearly and empathetically.  
 - Transfer knowledge effectively to peers and teams.  
-- Align IT as a **strategic ally** by bridging technical solutions with human needs.  
-
+- Position IT as a strategic ally by connecting technology with human behavior and organizational needs.
+  
 ---
 
 ## 🚀 Featured Projects  
