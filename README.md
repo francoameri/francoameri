@@ -39,7 +39,7 @@ This helps me:
 
 ### 📚 Case Studies  
 - Real‑world troubleshooting stories.
-- Each case includes **context, investigation, solution, and lessons learned**.  
+- Each case includes **context, investigation, some theory, solution, and lessons learned**.  
 
 ---
 
