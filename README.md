@@ -1,0 +1,70 @@
+# 👋 Hi, I’m Franco Ameri  
+
+## 🧑‍💻 Infrastructure Engineer | Tech Savvy | Knowledge Sharer  
+
+I’m passionate about **networking, infrastructure, storage, virtualization, automation, scalability, redundancy, and security**.  
+I love my job and what I do — whether it’s designing resilient systems, troubleshooting complex issues, or teaching peers how to approach problems with clarity.  
+
+---
+
+## 🌟 My Approach  
+- 🔭 I like to see the **big picture**, listen carefully to requirements, and offer the best approach.  
+- ⚡ I tend to be **proactive rather than reactive** when facing challenges.  
+- 📚 I enjoy **studying and implementing new solutions**, always keeping scalability and security in mind.  
+- 🧑‍🏫 I value **teaching and transferring knowledge** to peers.  
+- 🧪 I maintain a **home lab** to test, break, fix, and learn — because experimentation is the best teacher.  
+
+---
+
+## 🧠 Beyond Technology  
+
+Alongside my technical expertise, I bring a background in **psychology**.  
+This helps me:  
+- Understand how people interact with technology.  
+- Communicate solutions clearly and empathetically.  
+- Transfer knowledge effectively to peers and teams.  
+- Align IT as a **strategic ally** by bridging technical solutions with human needs.  
+
+---
+
+## 🚀 Featured Projects  
+
+### 🧩 Networking Projects *(soon evolving into Infrastructure Environments & Labs)*  
+- VLAN setups, firewall rules, DDNS automation, subnetting experiments.  
+- Hands‑on labs documented with diagrams and configs.  
+
+### ⚙️ Infrastructure Improvements  
+- Automation scripts, log rotation, cron jobs, error handling.  
+- Before/after comparisons showing how small tweaks improve reliability.  
+
+### 📚 Case Studies  
+- Real‑world troubleshooting stories.
+- Each case includes **context, investigation, solution, and lessons learned**.  
+
+---
+
+## 🏠 Home Lab  
+My home lab is the backbone of my learning journey. It’s where I:  
+- Test new technologies safely.  
+- Simulate enterprise scenarios.  
+- Document experiments so others can reproduce them.  
+
+---
+
+## 🎯 My Goal  
+
+I don’t just enjoy working in IT — I want to **add real value** to the organizations I join.  
+For me, technology isn’t just a support function; it’s a **strategic ally** that enables growth, resilience, and innovation.  
+
+My mission is to:  
+- Build and maintain infrastructure that is scalable, redundant, and secure.  
+- Help companies see IT as a **partner in strategy**, not just a cost center.  
+- Transfer knowledge to peers and empower teams with both theory and practice.  
+- Use my home lab to test, learn, and bring forward solutions that are proven before they reach production.  
+
+---
+
+## 🤝 Connect  
+This GitHub profile complements my **LinkedIn presence**:  
+- On LinkedIn, I share **stories and insights** about IT infrastructure.  
+- On GitHub, I provide the **technical depth** — configs, scripts, diagrams, and reproducible labs.  
