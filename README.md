@@ -67,4 +67,8 @@ My mission is to:
 ## 🤝 Connect  
 This GitHub profile complements my **LinkedIn presence**:  
 - On LinkedIn, I share **stories and insights** about IT infrastructure.  
-- On GitHub, I provide the **technical depth** — configs, scripts, diagrams, and reproducible labs.  
+- On GitHub, I provide the **technical depth** — configs, scripts, diagrams, and reproducible labs.
+
+- 💼 [LinkedIn](https://linkedin.com/in/fameri)  
+- 🌐 [GitHub](https://github.com/francoameri)  
+- ✉️ famerisbraccia@gmail.com
