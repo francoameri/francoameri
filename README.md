@@ -60,7 +60,8 @@ My mission is to:
 - Build and maintain infrastructure that is scalable, redundant, and secure.  
 - Help companies see IT as a **partner in strategy**, not just a cost center.  
 - Transfer knowledge to peers and empower teams with both theory and practice.  
-- Use my home lab to test, learn, and bring forward solutions that are proven before they reach production.  
+- Use my home lab to test, learn, and bring forward solutions that are proven before they reach production.
+- Contribute to the wider IT community by documenting reproducible labs, case studies, and automation scripts on GitHub — ensuring that my learning journey adds value beyond business outcomes.
 
 ---
 
