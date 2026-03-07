@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Franco Ameri <a href="https://creativecommons.org/licenses/by/4.0/"><img align="right" src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"/></a>
 
-## 🧑‍💻 Infrastructure Engineer | Technology Professional | Technical Educator <a href="https://github.com/francoameri"><img src="https://img.shields.io/github/followers/francoameri?label=Follow&style=social" alt="GitHub Followers"/></a> <a href="https://linkedin.com/in/fameri"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" alt="LinkedIn"/></a>
+## 🧑‍💻 Infrastructure Engineer | Knowledge Contributor <a href="https://github.com/francoameri"><img src="https://img.shields.io/github/followers/francoameri?label=Follow&style=social" alt="GitHub Followers"/></a> <a href="https://linkedin.com/in/fameri"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" alt="LinkedIn"/></a>
 
 I’m passionate about **networking, infrastructure, storage, virtualization, automation, scalability, redundancy, and security**.  
 I love my job and what I do — whether it’s designing resilient systems, troubleshooting complex issues, or teaching peers how to approach problems with clarity.  
