@@ -1,6 +1,6 @@
-# 👋 Hi, I’m Franco Ameri  
+# 👋 Hi, I’m Franco Ameri <a href="https://creativecommons.org/licenses/by/4.0/"><img align="right" src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"/></a>
 
-## 🧑‍💻 Infrastructure Engineer | Tech Savvy | Knowledge Sharer  
+## 🧑‍💻 Infrastructure Engineer | Technology Professional | Technical Educator <a href="https://github.com/francoameri"><img src="https://img.shields.io/github/followers/francoameri?label=Follow&style=social" alt="GitHub Followers"/></a> <a href="https://linkedin.com/in/fameri"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" alt="LinkedIn"/></a>
 
 I’m passionate about **networking, infrastructure, storage, virtualization, automation, scalability, redundancy, and security**.  
 I love my job and what I do — whether it’s designing resilient systems, troubleshooting complex issues, or teaching peers how to approach problems with clarity.  
@@ -73,3 +73,24 @@ This GitHub profile complements my **LinkedIn presence**:
 - 💼 [LinkedIn](https://linkedin.com/in/fameri)  
 - 🌐 [GitHub](https://github.com/francoameri)  
 - ✉️ famerisbraccia@gmail.com
+
+---
+
+## 📜 Licensing & Attribution
+
+All content in this repository — including essays, case studies, labs, and documentation — is shared under the  
+**Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+
+You are free to:
+- **Share** — copy and redistribute the material in any medium or format
+- **Adapt** — remix, transform, and build upon the material for any purpose, even commercially
+
+Under the following terms:
+- **Attribution** — Please give appropriate credit to **Franco [francoameri]** as the original author, provide a link to this repository, and indicate if changes were made.
+
+🔗 Full license text: [LICENSE.md](https://github.com/francoameri/francoameri/blob/main/LICENSE.md)
+
+---
+
+✍️ My goal is to make knowledge open and reusable, while ensuring authorship is respected.  
+If you find this work useful, a citation or link back here is always appreciated.
