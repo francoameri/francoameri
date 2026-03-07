@@ -51,7 +51,7 @@ My home lab is the backbone of my learning journey. It’s where I:
 
 ---
 
-## 🎯 My Goal  
+## 🎯 My Goal
 
 I don’t just enjoy working in IT — I want to **add real value** to the organizations I join.  
 For me, technology isn’t just a support function; it’s a **strategic ally** that enables growth, resilience, and innovation.  
@@ -60,8 +60,10 @@ My mission is to:
 - Build and maintain infrastructure that is scalable, redundant, and secure.  
 - Help companies see IT as a **partner in strategy**, not just a cost center.  
 - Transfer knowledge to peers and empower teams with both theory and practice.  
-- Use my home lab to test, learn, and bring forward solutions that are proven before they reach production.
-- Contribute to the wider IT community by documenting reproducible labs, case studies, and automation scripts on GitHub — ensuring that my learning journey adds value beyond business outcomes.
+- Use my home lab to test, learn, and bring forward solutions that are proven before they reach production.  
+- Contribute to the wider IT community by documenting reproducible labs, case studies, and automation scripts on GitHub — ensuring that my learning journey adds value beyond business outcomes.  
+
+As a **Knowledge Contributor**, my work is fueled by curiosity and a constant desire to understand more deeply. This intrinsic drive leads me to produce and share insights through essays, labs, and scenario‑driven documentation — translating complex infrastructure challenges into clear, teachable concepts for peers and the community. By turning practice, theory, and experience into knowledge, I sharpen my architect‑level thinking while adding tangible value to teams and organizations.
 
 ---
 
