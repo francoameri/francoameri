@@ -29,17 +29,21 @@ This helps me:
 
 ## 🚀 Featured Projects  
 
-### 🧩 Networking Projects *(soon evolving into Infrastructure Environments & Labs)*  
+### 🧩 [Infrastructure Projects and Labs](https://github.com/francoameri/infrastructure-playground) 
 - VLAN setups, firewall rules, DDNS automation, subnetting experiments.  
 - Hands‑on labs documented with diagrams and configs.  
 
-### ⚙️ Infrastructure Improvements  
+### ⚙️ [Infrastructure Improvements](https://github.com/francoameri/infrastructure-Improvements)  
 - Automation scripts, log rotation, cron jobs, error handling.  
 - Before/after comparisons showing how small tweaks improve reliability.  
 
-### 📚 Case Studies  
+### 📚 [Case Studies](https://github.com/francoameri/case-studies)  
 - Real‑world troubleshooting stories.
-- Each case includes **context, investigation, some theory, solution, and lessons learned**.  
+- Each case includes **context, investigation, some theory, solution, and lessons learned**.
+
+### 🛠 [Tools](https://github.com/francoameri/tools): Software & Hardware Utilities
+- A knowledge base for infrastructure professionals, showcasing third‑party tools that solve IT challenges.
+- Different software and hardware tools to monitor, improve performance and troubleshoot.
 
 ---
 
