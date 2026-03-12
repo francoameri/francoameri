@@ -41,7 +41,7 @@ This helps me:
 - Real‑world troubleshooting stories.
 - Each case includes **context, investigation, some theory, solution, and lessons learned**.
 
-### 🛠 [Tools](https://github.com/francoameri/tools): Software & Hardware Utilities
+### 🛠 [Tools: Software & Hardware Utilities](https://github.com/francoameri/tools)
 - A knowledge base for infrastructure professionals, showcasing third‑party tools that solve IT challenges.
 - Different software and hardware tools to monitor, improve performance and troubleshoot.
 
