@@ -47,7 +47,7 @@ This helps me:
 
 ---
 
-## 🏠 Home Lab  
+## 🏠 [Home Lab](https://github.com/francoameri/home-lab)  
 My home lab is the backbone of my learning journey. It’s where I:  
 - Test new technologies safely.  
 - Simulate enterprise scenarios.  
